@@ -1,0 +1,48 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# Temporary files
+*.tmp
+*_chunk*.wav
+*_chunk*.mp3
+*TEMP_MPY*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Google Cloud credentials (if any)
+*.json
+service-account-*.json
+credentials.json
+
+# Test outputs
+test_*.mp4
+output_*.mp4
+*_redubbed*.mp4
